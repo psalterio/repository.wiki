@@ -51,8 +51,8 @@ exemplo: http://www.psalterio.net/198
 
 
 ## 3) fazer correcções no teu PC (sem ser no github)
-um pouco mais complicado que o mini tutorial mas é melhor a longo termo para quem faz muitas correcções: https://www.youtube.com/watch?v=Eu-_wI-p-Hs
+um pouco mais complicado que o mini tutorial mas é melhor a longo termo para quem faz muitas correcções. Ver o video:
 
+[![Tutorial #1 - corrigir músicas no teu computador (mais elaborado)](http://img.youtube.com/vi/Eu-_wI-p-Hs/0.jpg)](https://www.youtube.com/watch?v=Eu-_wI-p-Hs "Tutorial #1 - corrigir músicas no teu computador (mais elaborado)")
 
 Se tiveres questões envia-nos um email para psalterio.net@gmail.com ou adiciona um "issue" aqui no github https://github.com/psalterio/repository/issues
-
