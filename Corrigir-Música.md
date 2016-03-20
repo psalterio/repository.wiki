@@ -1,3 +1,4 @@
+# opção 1: online (github)
 1. faz login no github (cria uma conta se ainda não tens). Qualquer pessoa com conta no github pode submeter alterações, que depois são revistas e autorizadas.
 2. vai à pasta das [músicas no github](https://github.com/psalterio/repository/tree/master/songs/)
 e abre a pasta "pt" para as musicas em Portugues, "en" em Ingles, etc.
@@ -9,8 +10,8 @@ https://github.com/psalterio/repository/blob/master/songs/pt/agradecer.tex
 6. finalmente para propagar as actualizações do github para a base de dados do 
 psalterio é preciso correr este script http://www.psalterio.net/update
 
-## fazer correcções no teu PC (sem ser no github)
-um pouco mais complicado que o mini tutorial mas é melhor a longo termo para quem faz muitas correcções. Ver o video:
+# opção 2: offline
+Para quem faz muitas correcções talvez seja melhor para fazer correcções diretamente no teu PC. Ver o video:
 
 [![Tutorial #1 - corrigir músicas no teu computador (mais elaborado)](http://img.youtube.com/vi/Eu-_wI-p-Hs/0.jpg)](https://www.youtube.com/watch?v=Eu-_wI-p-Hs "Tutorial #1 - corrigir músicas no teu computador (mais elaborado)")
 
