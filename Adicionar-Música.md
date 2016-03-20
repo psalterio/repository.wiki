@@ -1,5 +1,3 @@
-## Mini Tutorial para adicionar uma nova música
-
 Primeiro verifica que a música não existe no repositorio. 
 A forma mais fácil é ver a lista das músicas directamente aqui no gihub. Por exemplo vai à
 pasta das músicas em Português: https://github.com/psalterio/repository/tree/master/songs/pt
