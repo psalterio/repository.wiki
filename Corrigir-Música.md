@@ -8,3 +8,10 @@ https://github.com/psalterio/repository/blob/master/songs/pt/agradecer.tex
 5. carrega no botão “Commit changes” se fores um colborador directo (podes ver a lista dos colaborares directos neste link https://github.com/psalterio/repository/network/members). Se não estás na lista dos colaboradores directos basta carregares no botão "Propose file change" e depois "Pull Request". Agora basta esperar que um dos colaboradores directos aprove o teu ficheiro. Se gostarias de ser um colaborador directo envia-nos um email com o teu github user para te adicionarmos à lista.
 6. finalmente para propagar as actualizações do github para a base de dados do 
 psalterio é preciso correr este script http://www.psalterio.net/update
+
+## fazer correcções no teu PC (sem ser no github)
+um pouco mais complicado que o mini tutorial mas é melhor a longo termo para quem faz muitas correcções. Ver o video:
+
+[![Tutorial #1 - corrigir músicas no teu computador (mais elaborado)](http://img.youtube.com/vi/Eu-_wI-p-Hs/0.jpg)](https://www.youtube.com/watch?v=Eu-_wI-p-Hs "Tutorial #1 - corrigir músicas no teu computador (mais elaborado)")
+
+Se tiveres questões envia-nos um email para psalterio.net@gmail.com ou adiciona um "issue" aqui no github https://github.com/psalterio/repository/issues
