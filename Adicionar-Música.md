@@ -20,7 +20,7 @@ Ok, se de facto a música não existe então segue os seguintes passos:
 
 6. Agora vamos editar o novo ficheiro
    1. onde está "Title here" põe o titulo da nova música (exemplo: Jesus em Breve Virá)
-   2. substitui o novo id 999 pelo id do passo 1.)
+   2. substitui o novo id 999 pelo id do passo 1.
    3. adiciona o nome do autor da música e da letra (exemplo: music_by = {João André}), se nao souberes o nome dos autores deixa em branco
    4. só falta adicionar a letra e os acordes em cada secção correspondente (\beginverse ...
 \endverse, \beginchorus ... \endchorus). Podes sempre ver um [exemplo de outra música](https://github.com/psalterio/repository/blob/master/songs/pt/a_paz_do_ceu_40.tex). Não faz mal se não tiveres os acordes agora, podemos sempre adicionar depois. 
