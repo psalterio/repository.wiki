@@ -1,4 +1,6 @@
-Primeiro verifica que a música não existe no repositorio. 
+Gostarias de adicionar uma música nova no Psaltério? Estás no sítio certo! Qualquer pessoa pode introduzir músicas novas, basta seguir as instruções ...
+
+Primeiro verifica que a música não existe no repositório do GitHub. 
 A forma mais fácil é ver a lista das músicas directamente aqui no gihub. Por exemplo vai à
 pasta das músicas em Português: https://github.com/psalterio/repository/tree/master/songs/pt.
 Outra possibilidade é fazer uma pesquisa diretamente no site http://www.psalterio.net/search
