@@ -7,12 +7,14 @@ Ok, se de facto a música não existe então segue os seguintes passos:
 
 1. verifica qual é o id da nova música a introduzir através deste link:  http://www.psalterio.net/workshop/tools/db/check_new_id.php
 
-2. vai à pasta das músicas no github https://github.com/psalterio/repository/tree/master/songs
-e seleciona a lingua da música que vais adicionar. "pt" para Portugues, "en" para Ingles, etc.
+2. vai à pasta principal das músicas no github: https://github.com/psalterio/repository/tree/master/songs
+. Agora seleciona a pasta da língua da música que vais adicionar. **"pt" para Portugues**, "en" para Ingles, etc.
 
 3. no topo da página, carrega no botão "**Create new file**" para adicionar um novo ficheiro.
 
-4. escreve o nome do ficheiro. O nome é sempre o titulo da música com o id. Exemplo "hino_dos_rebentos_198.tex" (estamos a introduzir o id da música no fim do nome do ficheiro porque se houver músicas com titulos iguais - mesmo sendo differentes - evita-se um conflito, isto também serve para introduzir diferentes versões da mesma música)
+4. escreve o nome do ficheiro. O nome é sempre o titulo da música associado ao id e com a extensão ".tex" no fim. Exemplo "**viver_mais_a_esperanca_277.tex**" 
+   * **nota 1**: o id da música no fim do nome do ficheiro evita um conflito se houver musicas com títulos iguais, isto também serve para introduzir diferentes versões da mesma música. 
+   * **nota 2**: não utilizar caracteres especiais como a cedilha "ç" no nome do ficheiro. Os caracteres especiais criam vários problemas quando se faz clone do repositório e é difícil reverter os erros. Exemplo:  "viver_mais_a_esperança_277.tex" deve ficar "viver_mais_a_esperanca_277.tex"
 
 5. abre uma nova "tab" no teu browser e abre o exemplo que está neste link https://github.com/psalterio/repository/blob/master/songs/template_simple.tex. Agora copia o conteúdo do exemplo para o novo ficheiro que criaste no passo anterior.
 
