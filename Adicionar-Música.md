@@ -12,7 +12,7 @@ Ok, se de facto a música não existe então segue os seguintes passos:
 1. verifica qual é o id da nova música a introduzir através deste link:  http://www.psalterio.net/workshop/tools/db/check_new_id.php
 
 2. vai à pagina do repositorio das músicas: https://github.com/psalterio/repository
-. Seleciona a pasta "songs" e depois selection a pasta da língua da música que vais adicionar. **"pt" para Portugues**, "en" para Ingles, etc.
+. Seleciona a pasta "songs" e depois seleciona a pasta da língua da música que vais adicionar. **"pt" para Portugues**, "en" para Ingles, etc.
 
 3. no topo da página, carrega no botão "**Create new file**" para adicionar um novo ficheiro. Vai aparecer uma mensagem que diz "You’re creating a file in a project you don’t have write access to ... ". Não há problema. Isto quer dizer que foi feito um "fork" (é tipo uma bifurcação) do repositório para a tua conta do GitHub. Depois de fazeres as alterações irás fazer um "Pull Request" para enviar as tuas alterações para o repositório principal. 
 
