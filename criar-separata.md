@@ -10,6 +10,7 @@ Mas! Ainda assim é preciso fazer algum trabalho antes de introduzir a separata 
 https://github.com/psalterio/repository/edit/master/songbooks/2017/ACNAC-COMPANHEIROS2017/README.md
 
 Exemplo:
+
 n  | id    | title | git file | site link | 
 ---|-------|-------|----------|-----------| 
 1 | 63 | Sei que não vai tardar | [sei_que_nao_vai_tardar_63.tex](https://github.com/psalterio/repository/blob/master/songs/pt/sei_que_nao_vai_tardar_63.tex) | http://www.psalterio.net/63|  
