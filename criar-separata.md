@@ -1,4 +1,4 @@
-Para criar uma separata nova no Psaltério é um pouco mais complicado do que criar uma nova música porque de momento ainda é preciso ter permissões na base de dados para o fazer, ou seja terá que falar com o Miguel, o Bruno ou o Joel para o fazer.
+Para criar uma separata nova no Psaltério é um pouco mais complicado do que criar uma nova música porque de momento ainda é preciso ter permissões na base de dados para o fazer (falar com Miguel, o Bruno ou o Joel).
 
 Mas! Ainda assim é preciso fazer algum trabalho antes de introduzir a separata na base de dados.  
 
