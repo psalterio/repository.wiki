@@ -1,8 +1,8 @@
-Gostarias de adicionar uma música nova no Psaltério? Estás no sítio certo! Qualquer pessoa pode introduzir músicas novas, basta seguir as instruções ...
+Vamos adicionar uma música nova no Psaltério! Qualquer pessoa pode introduzir músicas novas seguindo estas instruções ...
 
 O primeiro passo é entrar na tua conta do GitHub (cria uma conta no [GitHub](https://github.com) caso ainda não tenhas).
 
-Agora verifica se a música já existe ou não no repositório. 
+Vamos verificar se a música já existe ou não no repositório. 
 A forma mais fácil é ver a lista das músicas directamente aqui no gihub. Por exemplo vai à
 pasta das músicas em Português: https://github.com/psalterio/repository/tree/master/songs/pt.
 Outra possibilidade é fazer uma pesquisa diretamente no site http://www.psalterio.net/search
@@ -18,9 +18,9 @@ Ok, se de facto a música não existe então segue os seguintes passos:
 
 4. escreve o nome do ficheiro. O nome é sempre o titulo da música associado ao id e com a extensão ".tex" no fim. Exemplo "**viver_mais_a_esperanca_277.tex**" 
    * **nota 1**: o id da música no fim do nome do ficheiro evita um conflito se houver musicas com títulos iguais, isto também serve para introduzir diferentes versões da mesma música. 
-   * **nota 2**: não utilizar caracteres especiais como a cedilha "ç" no nome do ficheiro. Os caracteres especiais criam vários problemas quando se faz clone do repositório e é difícil reverter os erros. Exemplo:  "viver_mais_a_esperança_277.tex" deve ficar "viver_mais_a_esperanca_277.tex"
+   * **nota 2**: não utilizar caracteres especiais como a cedilha "ç" no nome do ficheiro. Os caracteres especiais criam problemas quando se faz "clone" do repositório e é difícil reverter os erros. Exemplo:  "viver_mais_a_esperança_277.tex" deve ficar "viver_mais_a_esperanca_277.tex"
 
-5. abre uma nova "tab" no teu browser e abre o exemplo que está neste link https://github.com/psalterio/repository/blob/master/songs/template_simple.tex. Agora copia o conteúdo do exemplo para o novo ficheiro que criaste no passo anterior.
+5. abre uma nova "tab" no teu browser e abre o exemplo que está neste link https://github.com/psalterio/repository/blob/master/songs/template_simple.tex. Copia o conteúdo do template para o novo ficheiro que criaste no passo anterior.
 
 6. Vamos agora editar o novo ficheiro
    1. onde está "Title here" põe o titulo da nova música (exemplo: Viver Mais a Esperança)
